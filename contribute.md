@@ -20,7 +20,7 @@
  * Run Postgres using docker and connect it to the network
    - docker run -p 5432:5432 --name postgres -d -e POSTGRES_PASSWORD=MYSECRETPASSWORD --network old  postgres
  * Build the Docker file also add --network=host flag.
-   - docker build --network=host -t onestep .
+   - docker build -t onestep .
  * After the build is done start the docker image and add an environment with correct db url plus connect it to the network
    - docker run -p 3000:3000 --network old -e DATABASE_URL=postgresql://postgres:MYSECRETPASSWORD@postgres:5432/postgres onestep
 
